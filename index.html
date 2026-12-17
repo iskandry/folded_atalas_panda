@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>folded atlas panda</title>
+  <style>
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      background: #29483f;
+      overflow: hidden;
+    }
+    #table {
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      background: radial-gradient(ellipse at center, #526d59, #203c35);
+    }
+    #world {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .shade {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(180deg, #0d2d247a, transparent 24%, transparent 73%, #0c271fd9),
+                  radial-gradient(ellipse at 49% 48%, transparent 48%, #17372f55 100%);
+    }
+    h1 {
+      position: relative;
+      z-index: 2;
+      margin: 12px;
+      color: #2b3a33;
+    }
+    button {
+      position: relative;
+      z-index: 2;
+      margin: 12px;
+      color: #000000;
+    }
+  </style>
+</head>
+<body>
+  <main id="table">
+    <canvas id="world"></canvas>
+    <div class="shade" aria-hidden="true"></div>
+    <h1>folded atlas panda</h1>
+    <button id="prev">prev</button>
+    <button id="next">next</button>
+  </main>
+
+  <script type="module" src="core.js"></script>
+</body>
+</html>
